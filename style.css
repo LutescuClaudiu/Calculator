@@ -1,0 +1,102 @@
+/* General Page Layout */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #e0e0e0, #c9d6ff);
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+/* Calculator Container */
+#constructor {
+  display: flex;
+  flex-direction: column;
+  width: 320px;
+  height: 480px;
+  border-radius: 20px;
+  background-color: #222;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+}
+
+/* Screen Section */
+#screen {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  background-color: #111;
+  color: #0f0;
+  font-size: 2rem;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* Buttons Container */
+#buttons {
+  flex: 3;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  padding: 10px;
+  background-color: #333;
+}
+
+/* Each Row of Buttons */
+.rows {
+  display: flex;
+  justify-content: space-around;
+  flex: 1;
+  gap: 10px;
+}
+
+/* Buttons */
+.rows div {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #444;
+  color: white;
+  font-size: 1.5rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+/* Spacing between buttons */
+.rows div:not(:last-child) {
+  margin-right: 10px;
+}
+
+/* Hover and Active Effects */
+.rows div:hover {
+  background-color: #555;
+}
+
+.rows div:active {
+  background-color: #777;
+}
+
+/* Special Buttons (Operators, Clear, etc.) */
+#sign\+, #sign\-, #sign\*, #sign\/, #sign\= {
+  background-color: #f39c12;
+}
+
+#sign\+:hover,
+#sign\-:hover,
+#sign\*:hover,
+#sign\/:hover,
+#sign\=:hover {
+  background-color: #f1c40f;
+}
+
+#clear {
+  background-color: #e74c3c;
+}
+
+#clear:hover {
+  background-color: #ff6b6b;
+}
